@@ -2,7 +2,7 @@
 # the CLIs it runs, then copies only its runtime closure into an empty image.
 # wrangler builds this for Cloudflare Containers (Deploy button, CI, and
 # `pnpm run deploy`); it needs nothing on the host but Docker or Podman.
-FROM docker.io/nixos/nix:2.35.3@sha256:62c506c32c75395163676006f0c00d75c31578fffaac1167d600289f72477b78 AS build
+FROM docker.io/nixos/nix:2.36.1@sha256:c6d705b3a31501522d4492c4c136d785618a593ea0f30a6be1cbf3e5d8e0fc90 AS build
 WORKDIR /src
 COPY . .
 RUN nix --extra-experimental-features "nix-command flakes" \
